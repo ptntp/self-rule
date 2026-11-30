@@ -6,14 +6,17 @@
  *
  * 同一支腳本兩種用途：
  *   - type=generic      → 面板：查詢並顯示剩餘額度
- *   - type=http-request → 攔截 https://ifttt-credits.surge/* 完成 OAuth 授權
+ *   - type=http-request → 攔截 https://ifttt-credits.surge/*（Surge 內的虛擬網域）提供授權頁
+ *
+ * IFTTT 的 OAuth 只接受白名單 redirect URI（loopback），Surge 攔不到 localhost，
+ * 所以授權後會跳到打不開的 localhost 頁面，把該網址複製貼回授權頁即可。
  *
  * 首次使用：在 Safari 開啟 https://ifttt-credits.surge/login（需完整輸入 https://）
  * 重新授權：開啟 https://ifttt-credits.surge/reset 後再走一次 /login
  */
 
 const HOST = 'ifttt-credits.surge';
-const REDIRECT_URI = `https://${HOST}/callback`;
+const REDIRECT_CANDIDATES = ['http://localhost:33418/callback', 'http://127.0.0.1:33418/callback'];
 const MCP_URL = 'https://ifttt.com/mcp';
 const AUTH_URL = 'https://ifttt.com/oauth/authorize';
 const TOKEN_URL = 'https://ifttt.com/oauth/token';
@@ -132,24 +135,30 @@ function b64url(bytes) {
 // ---------- OAuth ----------
 async function ensureClient() {
   const c = store.get('client');
-  if (c && c.client_id && c.redirect_uri === REDIRECT_URI) return c;
-  const r = await http('post', {
-    url: REG_URL,
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-    body: JSON.stringify({
-      client_name: 'Surge IFTTT Credits Panel',
-      redirect_uris: [REDIRECT_URI],
-      grant_types: ['authorization_code', 'refresh_token'],
-      response_types: ['code'],
-      token_endpoint_auth_method: 'none',
-      scope: 'mcp',
-    }),
-  });
-  if (r.status >= 300) throw new Error(`註冊 OAuth client 失敗（HTTP ${r.status}）：${r.body.slice(0, 300)}`);
-  const j = JSON.parse(r.body);
-  const client = { client_id: j.client_id, client_secret: j.client_secret || null, redirect_uri: REDIRECT_URI };
-  store.set('client', client);
-  return client;
+  if (c && c.client_id && REDIRECT_CANDIDATES.indexOf(c.redirect_uri) >= 0) return c;
+  const errors = [];
+  for (const uri of REDIRECT_CANDIDATES) {
+    const r = await http('post', {
+      url: REG_URL,
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        client_name: 'Surge IFTTT Credits Panel',
+        redirect_uris: [uri],
+        grant_types: ['authorization_code', 'refresh_token'],
+        response_types: ['code'],
+        token_endpoint_auth_method: 'none',
+        scope: 'mcp',
+      }),
+    });
+    if (r.status < 300) {
+      const j = JSON.parse(r.body);
+      const client = { client_id: j.client_id, client_secret: j.client_secret || null, redirect_uri: uri };
+      store.set('client', client);
+      return client;
+    }
+    errors.push(`${uri} → HTTP ${r.status}：${r.body.slice(0, 200)}`);
+  }
+  throw new Error('註冊 OAuth client 失敗：\n' + errors.join('\n'));
 }
 
 function saveToken(j, oldRefresh) {
@@ -303,15 +312,54 @@ async function panel() {
 }
 
 // ---------- OAuth 頁面（http-request） ----------
-function page(title, msg) {
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function html(title, inner) {
   return {
     status: 200,
-    headers: { 'Content-Type': 'text/html; charset=utf-8' },
+    headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' },
     body: `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}</title><body style="font:17px -apple-system,sans-serif;padding:2em;line-height:1.6">
-<h2>${esc(title)}</h2><p>${esc(msg)}</p></body>`,
+<title>${esc(title)}</title><body style="font:17px -apple-system,sans-serif;padding:1.5em;line-height:1.6;word-break:break-all">
+<h2>${esc(title)}</h2>${inner}</body>`,
   };
+}
+
+const page = (title, msg) => html(title, `<p>${esc(msg).replace(/\n/g, '<br>')}</p>`);
+
+function loginPage(authUrl) {
+  return html('IFTTT Credits 授權', `
+<ol>
+<li><a href="${esc(authUrl)}" target="_blank"><b>點這裡前往 IFTTT 授權</b></a>（會開新分頁）</li>
+<li>同意授權後，會跳到一個<b>打不開的 localhost 頁面</b>，這是正常的。點網址列，複製整串網址（含 <code>?code=</code>）。</li>
+<li>回到這個分頁，貼到下面並送出。</li>
+</ol>
+<form action="https://${HOST}/exchange" method="get">
+<input name="u" placeholder="http://localhost:33418/callback?code=..." autocomplete="off" autocapitalize="off"
+ style="width:100%;font-size:16px;padding:.6em;box-sizing:border-box">
+<button style="margin-top:.8em;font-size:17px;padding:.5em 1.5em">送出</button>
+</form>`);
+}
+
+async function finish(q) {
+  if (q.error) return page('授權失敗', `${q.error}${q.error_description ? '：' + q.error_description : ''}`);
+  if (!q.code) return page('授權失敗', '網址裡找不到 code，請確認複製的是授權後跳轉的完整網址。');
+  const p = store.get('pkce');
+  const c = store.get('client');
+  if (!p || !c || p.state !== q.state) return page('授權失敗', 'state 不符或已過期，請重新開啟 /login。');
+  const r = await tokenRequest({
+    grant_type: 'authorization_code', code: q.code, redirect_uri: c.redirect_uri, code_verifier: p.verifier,
+  });
+  if (r.status >= 300 || !r.json || !r.json.access_token) {
+    return page('換取 token 失敗', `HTTP ${r.status}：${String(r.raw).slice(0, 300)}`);
+  }
+  saveToken(r.json);
+  store.set('pkce', null);
+  let msg = '授權完成，回到 Surge 重新整理面板即可。';
+  try {
+    const v = render(await fetchUserInfo(r.json.access_token));
+    msg = v.content + '\n\n' + msg;
+  } catch (e) {}
+  return page('✅ IFTTT Credits 已連結', msg);
 }
 
 async function auth(req) {
@@ -330,35 +378,19 @@ async function auth(req) {
     const url = AUTH_URL + '?' + form({
       response_type: 'code',
       client_id: c.client_id,
-      redirect_uri: REDIRECT_URI,
+      redirect_uri: c.redirect_uri,
       scope: 'mcp',
       state,
       code_challenge: b64url(sha256(verifier)),
       code_challenge_method: 'S256',
       resource: MCP_URL,
     });
-    return { status: 302, headers: { Location: url } };
+    return loginPage(url);
   }
 
-  if (path === '/callback') {
-    const q = parseQuery(req.url);
-    if (q.error) return page('授權失敗', `${q.error}${q.error_description ? '：' + q.error_description : ''}`);
-    const p = store.get('pkce');
-    if (!p || p.state !== q.state) return page('授權失敗', 'state 不符或已過期，請重新開啟 /login。');
-    const r = await tokenRequest({
-      grant_type: 'authorization_code', code: q.code, redirect_uri: REDIRECT_URI, code_verifier: p.verifier,
-    });
-    if (r.status >= 300 || !r.json || !r.json.access_token) {
-      return page('換取 token 失敗', `HTTP ${r.status}：${String(r.raw).slice(0, 300)}`);
-    }
-    saveToken(r.json);
-    store.set('pkce', null);
-    let msg = '授權完成，回到 Surge 重新整理面板即可。';
-    try {
-      const v = render(await fetchUserInfo(r.json.access_token));
-      msg = v.content.replace(/\n/g, '｜') + '。' + msg;
-    } catch (e) {}
-    return page('✅ IFTTT Credits 已連結', msg);
+  if (path === '/exchange') {
+    const u = (parseQuery(req.url).u || '').trim();
+    return finish(parseQuery(u.indexOf('?') >= 0 ? u : '?' + u));
   }
 
   return page('IFTTT Credits', `可用路徑：/login 授權、/reset 清除授權。`);
