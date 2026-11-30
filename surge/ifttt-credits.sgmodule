@@ -5,8 +5,8 @@
 IFTTT-Credits = script-name=ifttt-credits-panel,update-interval=1800
 
 [Script]
-ifttt-credits-panel = type=generic,timeout=30,script-path=https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/Panel/ifttt-credits.js
-ifttt-credits-auth = type=http-request,pattern=^https?:\/\/ifttt-credits\.surge\/,timeout=30,script-path=https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/Panel/ifttt-credits.js
+ifttt-credits-panel = type=generic,timeout=30,script-path=https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/surge/ifttt-credits.js
+ifttt-credits-auth = type=http-request,pattern=^https?:\/\/ifttt-credits\.surge\/,timeout=30,script-path=https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/surge/ifttt-credits.js
 
 [MITM]
 hostname = %APPEND% ifttt-credits.surge
