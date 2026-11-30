@@ -340,12 +340,21 @@ function loginPage(authUrl) {
 </form>`);
 }
 
+function pendingList() {
+  const v = store.get('pkce');
+  return (Array.isArray(v) ? v : []).filter((x) => Date.now() - x.t < 30 * 60 * 1000);
+}
+
 async function finish(q) {
   if (q.error) return page('授權失敗', `${q.error}${q.error_description ? '：' + q.error_description : ''}`);
   if (!q.code) return page('授權失敗', '網址裡找不到 code，請確認複製的是授權後跳轉的完整網址。');
-  const p = store.get('pkce');
+  const list = pendingList();
   const c = store.get('client');
-  if (!p || !c || p.state !== q.state) return page('授權失敗', 'state 不符或已過期，請重新開啟 /login。');
+  // Safari 切回分頁時可能重新載入 /login 產生新 state，所以保留最近幾筆，用 state 對應
+  const p = q.state ? list.find((x) => x.state === q.state) : list[list.length - 1];
+  if (!p || !c) {
+    return page('授權失敗', `找不到對應的授權請求（${q.state ? 'state 不符' : '回傳網址沒有 state'}，待處理 ${list.length} 筆）。請重新開啟 /login 再試一次。`);
+  }
   const r = await tokenRequest({
     grant_type: 'authorization_code', code: q.code, redirect_uri: c.redirect_uri, code_verifier: p.verifier,
   });
@@ -374,7 +383,9 @@ async function auth(req) {
     const c = await ensureClient();
     const verifier = randStr(64);
     const state = randStr(24);
-    store.set('pkce', { verifier, state, t: Date.now() });
+    const list = pendingList();
+    list.push({ verifier, state, t: Date.now() });
+    store.set('pkce', list.slice(-10));
     const url = AUTH_URL + '?' + form({
       response_type: 'code',
       client_id: c.client_id,
