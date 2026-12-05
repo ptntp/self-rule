@@ -1,9 +1,11 @@
 # 中國媒體攔截規則集（自動合併）
-# 自動生成時間: 2026-12-06 01:02:55 CST
+# 自動生成時間: 2026-12-06 01:05:33 CST
 # 規則源配置: china_reject.list
 
 
-# 本次合併包含 13 個規則源：
+# 本次合併包含 15 個規則源：
+#   - https://surge.bojin.co/geosite/full/roblox (https://surge.bojin.co/geosite/full/roblox)
+#   - https://surge.bojin.co/geosite/full/xiaohongshu (https://surge.bojin.co/geosite/full/xiaohongshu)
 #   - https://surge.bojin.co/geosite/bilibili (https://surge.bojin.co/geosite/bilibili)
 #   - https://surge.bojin.co/geosite/bilibili-cdn (https://surge.bojin.co/geosite/bilibili-cdn)
 #   - https://surge.bojin.co/geosite/bilibili-game (https://surge.bojin.co/geosite/bilibili-game)
@@ -18,7 +20,7 @@
 #   - https://surge.bojin.co/geosite/full/douyin (https://surge.bojin.co/geosite/full/douyin)
 #   - own (https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/own.list)
 
-# 下載成功: 13 個 | 下載失敗: 0 個
+# 下載成功: 15 個 | 下載失敗: 0 個
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -80,7 +82,11 @@ DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net
 DOMAIN,api.iplay.163.com
 DOMAIN,aqqmusic.tc.qq.com
 DOMAIN,bytedance.map.fastly.net
+DOMAIN,d1unuk07s6td74.cloudfront.net
+DOMAIN,d348twzf7a8p5.cloudfront.net
+DOMAIN,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
 DOMAIN,dldir1.qq.com
+DOMAIN,doy2mn9upadnk.cloudfront.net
 DOMAIN,iacc.qq.com
 DOMAIN,ins-eeww7kom.ias.tencent-cloud.net
 DOMAIN,ios.video.mpush.qq.com
@@ -96,6 +102,9 @@ DOMAIN,p3-ad-sign.byteimg.com
 DOMAIN,p6-ad-sign.byteimg.com
 DOMAIN,p9-ad-sign.byteimg.com
 DOMAIN,rdelivery.qq.com
+DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
+DOMAIN,roblox-poc.global.ssl.fastly.net
+DOMAIN,robloxcorp.s.llnwi.net
 DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
@@ -373,6 +382,7 @@ DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,arco.design
 DOMAIN-SUFFIX,ark-doc-resources.cn
 DOMAIN-SUFFIX,as84e.cn
+DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,auto-validation.com
 DOMAIN-SUFFIX,awemeughun.com
 DOMAIN-SUFFIX,awemeuglang.com
@@ -516,6 +526,7 @@ DOMAIN-SUFFIX,bkapps.com
 DOMAIN-SUFFIX,bkclouds.cc
 DOMAIN-SUFFIX,bktencent.com
 DOMAIN-SUFFIX,blmpb.com
+DOMAIN-SUFFIX,blox.com
 DOMAIN-SUFFIX,bogg4.cn
 DOMAIN-SUFFIX,boxdouyin.com
 DOMAIN-SUFFIX,bpgslbcn.com
@@ -856,6 +867,7 @@ DOMAIN-SUFFIX,dgno3.cn
 DOMAIN-SUFFIX,dhrest.com
 DOMAIN-SUFFIX,dhrest2.com
 DOMAIN-SUFFIX,di28nl.com
+DOMAIN-SUFFIX,diandianlife.top
 DOMAIN-SUFFIX,diffir.com
 DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,discuz.net
@@ -1131,9 +1143,12 @@ DOMAIN-SUFFIX,gneec4.com
 DOMAIN-SUFFIX,gneec5.com
 DOMAIN-SUFFIX,gneeccloud.com
 DOMAIN-SUFFIX,go2map.com
+DOMAIN-SUFFIX,goblocks.com
+DOMAIN-SUFFIX,goblox.com
 DOMAIN-SUFFIX,gogokid.com
 DOMAIN-SUFFIX,gogokid.com.cn
 DOMAIN-SUFFIX,goldenear.club
+DOMAIN-SUFFIX,gooblox.com
 DOMAIN-SUFFIX,goto-game.com
 DOMAIN-SUFFIX,goto-game.mobi
 DOMAIN-SUFFIX,goto-game.net.cn
@@ -1220,6 +1235,7 @@ DOMAIN-SUFFIX,huaweisre.com
 DOMAIN-SUFFIX,huaweistatic.com
 DOMAIN-SUFFIX,huaweiyun.com
 DOMAIN-SUFFIX,huaxiong.com
+DOMAIN-SUFFIX,humancoexperience.com
 DOMAIN-SUFFIX,hunaniptv.com
 DOMAIN-SUFFIX,hunantv.com
 DOMAIN-SUFFIX,huoshan.com
@@ -1873,17 +1889,61 @@ DOMAIN-SUFFIX,r9t1.com
 DOMAIN-SUFFIX,rat3c.com
 DOMAIN-SUFFIX,ratingtoken.com.cn
 DOMAIN-SUFFIX,ratingtoken.net
+DOMAIN-SUFFIX,rblx.co
+DOMAIN-SUFFIX,rblx.com
+DOMAIN-SUFFIX,rblx.org
+DOMAIN-SUFFIX,rbx.com
+DOMAIN-SUFFIX,rbxcdn.com
+DOMAIN-SUFFIX,rbxinfra.net
+DOMAIN-SUFFIX,rbxlabs.com
+DOMAIN-SUFFIX,rbxtrk.com
 DOMAIN-SUFFIX,readnovel.com
 DOMAIN-SUFFIX,realcybertron.com
+DOMAIN-SUFFIX,redelight.cn
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-SUFFIX,rednote.com.my
+DOMAIN-SUFFIX,rednotecdn.com
 DOMAIN-SUFFIX,report.qqweb.qq.com
 DOMAIN-SUFFIX,report.tencentmusic.com
 DOMAIN-SUFFIX,rmonitor.qq.com
 DOMAIN-SUFFIX,rmwxgame.com
+DOMAIN-SUFFIX,rnote.com
+DOMAIN-SUFFIX,ro-blox.com
+DOMAIN-SUFFIX,roadblocks.com
+DOMAIN-SUFFIX,roblocks.com
+DOMAIN-SUFFIX,roblox-api.arkoselabs.com
+DOMAIN-SUFFIX,roblox.ca
+DOMAIN-SUFFIX,roblox.cc
+DOMAIN-SUFFIX,roblox.cl
 DOMAIN-SUFFIX,roblox.cn
+DOMAIN-SUFFIX,roblox.co.jp
+DOMAIN-SUFFIX,roblox.co.uk
+DOMAIN-SUFFIX,roblox.com
+DOMAIN-SUFFIX,roblox.de
+DOMAIN-SUFFIX,roblox.dk
+DOMAIN-SUFFIX,roblox.eu
+DOMAIN-SUFFIX,roblox.fr
+DOMAIN-SUFFIX,roblox.hu
+DOMAIN-SUFFIX,roblox.it
+DOMAIN-SUFFIX,roblox.jp
+DOMAIN-SUFFIX,roblox.kr
+DOMAIN-SUFFIX,roblox.mx
+DOMAIN-SUFFIX,roblox.net
+DOMAIN-SUFFIX,roblox.org
+DOMAIN-SUFFIX,roblox.ph
+DOMAIN-SUFFIX,roblox.pt
+DOMAIN-SUFFIX,roblox.sk
+DOMAIN-SUFFIX,roblox.tv
+DOMAIN-SUFFIX,roblox.uk
+DOMAIN-SUFFIX,roblox.us
+DOMAIN-SUFFIX,roblox.vn
 DOMAIN-SUFFIX,robloxdev.cn
+DOMAIN-SUFFIX,robloxlabs.com
 DOMAIN-SUFFIX,rongshuxia.com
 DOMAIN-SUFFIX,router-hwtest.cn
 DOMAIN-SUFFIX,router-test.cn
+DOMAIN-SUFFIX,rowblocks.com
+DOMAIN-SUFFIX,rowblox.com
 DOMAIN-SUFFIX,rsproxy.cn
 DOMAIN-SUFFIX,rtx.com.cn
 DOMAIN-SUFFIX,rubylink.cn
@@ -2568,6 +2628,9 @@ DOMAIN-SUFFIX,x3g1.com
 DOMAIN-SUFFIX,xck31.cn
 DOMAIN-SUFFIX,xflowedge.com
 DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xhscdn.net
+DOMAIN-SUFFIX,xhslink.com
+DOMAIN-SUFFIX,xhsrcdn.com
 DOMAIN-SUFFIX,xiami.com
 DOMAIN-SUFFIX,xiami.net
 DOMAIN-SUFFIX,xiangrikuijianzhan.com
@@ -2872,6 +2935,6 @@ USER-AGENT,xiami*
 USER-AGENT,youku*
 
 # ====== 統計信息 ======
-# 最終規則數: 2850 條
-# 重複已去除: 325 條
-# 下載成功率: 13/13
+# 最終規則數: 2911 條
+# 重複已去除: 327 條
+# 下載成功率: 15/15
