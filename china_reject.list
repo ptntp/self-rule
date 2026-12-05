@@ -4,28 +4,32 @@
 # 空行會被忽略
 
 # BiliBili 相關
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BiliBili/BiliBili.list
+https://surge.bojin.co/geosite/bilibili
+https://surge.bojin.co/geosite/bilibili-cdn
+https://surge.bojin.co/geosite/bilibili-game
+https://surge.bojin.co/geosite/bilibili2
 
 # CCTV 相關
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/CCTV/CCTV.list
+https://surge.bojin.co/geosite/cctv
 
 # 中國媒體
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMedia/ChinaMedia.list
 
 # 騰訊相關
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Tencent/Tencent.list
+https://surge.bojin.co/geosite/tencent
 
 # 字節跳動
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ByteDance/ByteDance.list
+https://surge.bojin.co/geosite/bytedance
+https://surge.bojin.co/geosite/bytedance-ai-!cn
 
 # 金山軟件
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Kingsoft/Kingsoft.list
+https://surge.bojin.co/geosite/kingsoft
 
 # TikTok
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TikTok/TikTok.list
+https://surge.bojin.co/geosite/tiktok
 
 # 抖音
-https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/Douyin.list
+https://surge.bojin.co/geosite/full/douyin
 
 # 自定義拒絕規則
 https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/own.list
