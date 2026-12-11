@@ -10,15 +10,21 @@ on:
     paths:
       - 'china_reject.list'  # 當配置文件變更時自動執行
 
+# 同一時間只跑一個，避免兩個執行互相搶著推送
+concurrency:
+  group: merge-rules
+  cancel-in-progress: false
+
 jobs:
   merge-rules:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          ref: main  # 一律取最新的 main（re-run 時也不會用到舊 commit）
           
       - name: Read config and merge rules
         run: |
@@ -127,7 +133,23 @@ jobs:
             RULE_COUNT=$(grep -v '^#' china-media-reject.list | grep -v '^$' | wc -l)
             TIMESTAMP=$(TZ='Asia/Taipei' date '+%Y-%m-%d %H:%M:%S')
             git commit -m "🤖 Auto update: $RULE_COUNT rules - $TIMESTAMP"
-            git push
+
+            # 推送前先同步遠端；遇到衝突以本次產生的檔案為準，最多重試 3 次
+            PUSHED=false
+            for i in 1 2 3; do
+              if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+                PUSHED=true
+                break
+              fi
+              echo "⚠️  第 $i 次推送失敗，5 秒後重試..."
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
+
+            if [ "$PUSHED" != "true" ]; then
+              echo "❌ 推送失敗（已重試 3 次）"
+              exit 1
+            fi
             echo "✅ 規則已更新並推送到倉庫"
           fi
           
