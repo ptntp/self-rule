@@ -1,0 +1,13 @@
+#!name=MOZE 每日簽到
+#!desc=每天自動在 MOZE 簽到，通知連續天數、星星與下次獎勵。打開 MOZE 時自動取得憑證（只存在 Surge 本機），不用手動設定。
+#!system=ios
+#!category=簽到
+#!arguments=CRON:30 8 * * *,NOTIFY:all
+#!arguments-desc=CRON：每天簽到的時間（cron 格式，預設每天 08:30）。NOTIFY：all＝每次都通知、fail＝只在失敗或取得新憑證時通知、none＝不通知。第一次使用請打開 MOZE 一次，讓 Surge 取得憑證。
+
+[Script]
+moze-checkin = type=cron,cronexp="{{{CRON}}}",wake-system=1,timeout=60,script-path=https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/surge/moze-checkin.js,argument="notify={{{NOTIFY}}}"
+moze-token = type=http-request,pattern=^https:\/\/sync\.moze\.app\/api\/v\d+\/,requires-body=false,timeout=10,script-path=https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/surge/moze-checkin.js,argument="notify={{{NOTIFY}}}"
+
+[MITM]
+hostname = %APPEND% sync.moze.app
