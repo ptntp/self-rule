@@ -1,0 +1,33 @@
+#!name=Claude 與 Anthropic 直連
+#!desc=Surge iOS 5.8.0 以上適用。使用 TLS SNI 與 HTTP Host 擴充比對。含 Datadog 和 Sentry 兩個遙測主機。此清單不會自動更新。
+
+# V2Fly geosite:anthropic
+# https://github.com/v2fly/domain-list-community/blob/master/data/anthropic
+# 2026-12-22
+
+[Rule]
+DOMAIN-SUFFIX,ant.dev,DIRECT,extended-matching
+DOMAIN-SUFFIX,anthropic.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,anthropic.team,DIRECT,extended-matching
+DOMAIN-SUFFIX,antspace.dev,DIRECT,extended-matching
+DOMAIN-SUFFIX,chatbotclaude.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,clau.de,DIRECT,extended-matching
+DOMAIN-SUFFIX,claude.ai,DIRECT,extended-matching
+DOMAIN-SUFFIX,claude.app,DIRECT,extended-matching
+DOMAIN-SUFFIX,claude.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,claude.dev,DIRECT,extended-matching
+DOMAIN-SUFFIX,claude.new,DIRECT,extended-matching
+DOMAIN-SUFFIX,claude.site,DIRECT,extended-matching
+DOMAIN-SUFFIX,claudeacademy.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,claudemcpclient.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,claudemcpcontent.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,claudepages.dev,DIRECT,extended-matching
+DOMAIN-SUFFIX,claudestudio.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,claudeusercontent.com,DIRECT,extended-matching
+
+# 官網 CDN
+DOMAIN,servd-anthropic-website.b-cdn.net,DIRECT,extended-matching
+
+# Claude Code 遙測。若要沿用原本的遙測分流設定，請刪除以下兩行。
+DOMAIN,http-intake.logs.us5.datadoghq.com,DIRECT,extended-matching
+DOMAIN,o1158394.ingest.us.sentry.io,DIRECT,extended-matching
