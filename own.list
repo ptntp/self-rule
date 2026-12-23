@@ -1,4 +1,5 @@
-DOMAIN,accounts.google.com/gsi/*
+# Google 登入彈窗：網域規則不能含路徑，原本的寫法不會生效。要攔截請改用下一行，並對 accounts.google.com 開啟 MITM（網站上的 Google 登入按鈕也會失效）
+# URL-REGEX,^https:\/\/accounts\.google\.com\/gsi\/
 DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-SUFFIX,360.com
 DOMAIN-SUFFIX,360.cn
@@ -7,7 +8,6 @@ DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,ixigua.com
 DOMAIN-SUFFIX,pstatp.com
-DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-SUFFIX,chinatimes.com
 DOMAIN-SUFFIX,ctitv.com.tw
 DOMAIN-SUFFIX,bilibili.com
@@ -42,7 +42,6 @@ DOMAIN-SUFFIX,gov.cn
 # 小紅書
 DOMAIN-SUFFIX,fengkongcloud.com
 DOMAIN-SUFFIX,xhscdn.com
-DOMAIN-SUFFIX,xiaohongshu.com
 
 # tiktok
 DOMAIN-SUFFIX,amemv.com
@@ -71,8 +70,6 @@ DOMAIN-SUFFIX,360-g.cn
 DOMAIN-SUFFIX,360-g.net
 DOMAIN-SUFFIX,360-game.net
 DOMAIN-SUFFIX,360-jr.com
-DOMAIN-SUFFIX,360.cn
-DOMAIN-SUFFIX,360.com
 DOMAIN-SUFFIX,3600.com
 DOMAIN-SUFFIX,360adlab.cn
 DOMAIN-SUFFIX,360adlab.com
