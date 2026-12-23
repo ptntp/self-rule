@@ -1,28 +1,24 @@
 # 中國媒體攔截規則集（自動合併）
-# 自動生成時間: 2026-12-22 20:19:38 CST
+# 自動生成時間: 2026-12-23 09:39:25 CST
 # 規則源配置: china_reject.list
 
-
 # 本次合併包含 15 個規則源：
-#   - https://surge.bojin.co/geosite/full/roblox (https://surge.bojin.co/geosite/full/roblox)
-#   - https://surge.bojin.co/geosite/full/xiaohongshu (https://surge.bojin.co/geosite/full/xiaohongshu)
-#   - https://surge.bojin.co/geosite/bilibili (https://surge.bojin.co/geosite/bilibili)
-#   - https://surge.bojin.co/geosite/bilibili-cdn (https://surge.bojin.co/geosite/bilibili-cdn)
-#   - https://surge.bojin.co/geosite/bilibili-game (https://surge.bojin.co/geosite/bilibili-game)
-#   - https://surge.bojin.co/geosite/bilibili2 (https://surge.bojin.co/geosite/bilibili2)
-#   - https://surge.bojin.co/geosite/cctv (https://surge.bojin.co/geosite/cctv)
-#   - ChinaMedia (https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMedia/ChinaMedia.list)
-#   - https://surge.bojin.co/geosite/tencent (https://surge.bojin.co/geosite/tencent)
-#   - https://surge.bojin.co/geosite/bytedance (https://surge.bojin.co/geosite/bytedance)
-#   - https://surge.bojin.co/geosite/bytedance-ai-!cn (https://surge.bojin.co/geosite/bytedance-ai-!cn)
-#   - https://surge.bojin.co/geosite/kingsoft (https://surge.bojin.co/geosite/kingsoft)
-#   - https://surge.bojin.co/geosite/tiktok (https://surge.bojin.co/geosite/tiktok)
-#   - https://surge.bojin.co/geosite/full/douyin (https://surge.bojin.co/geosite/full/douyin)
-#   - own (https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/own.list)
+#   - https://surge.bojin.co/geosite/full/roblox
+#   - https://surge.bojin.co/geosite/full/xiaohongshu
+#   - https://surge.bojin.co/geosite/bilibili
+#   - https://surge.bojin.co/geosite/bilibili-cdn
+#   - https://surge.bojin.co/geosite/bilibili-game
+#   - https://surge.bojin.co/geosite/bilibili2
+#   - https://surge.bojin.co/geosite/cctv
+#   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMedia/ChinaMedia.list
+#   - https://surge.bojin.co/geosite/tencent
+#   - https://surge.bojin.co/geosite/bytedance
+#   - https://surge.bojin.co/geosite/bytedance-ai-!cn
+#   - https://surge.bojin.co/geosite/kingsoft
+#   - https://surge.bojin.co/geosite/tiktok
+#   - https://surge.bojin.co/geosite/full/douyin
+#   - https://raw.githubusercontent.com/ptntp/self-rule/refs/heads/main/own.list
 
-# 下載成功: 15 個 | 下載失敗: 0 個
-
-DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com
@@ -35,10 +31,6 @@ DOMAIN,0gr4uqmtt8y41hcjzgazdrpbz.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjzgazdrpjt.ourdvsss.com
 DOMAIN,0gr5dgmttgha1hcj38yzdncb3.ourdvsss.com
 DOMAIN,112-81-125-43.dhost.00cdn.com
-DOMAIN,113-219-145-1.ksyungslb.com
-DOMAIN,114-236-92-129.ksyungslb.com
-DOMAIN,17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net
-DOMAIN,180-101-74-1.ksyungslb.com
 DOMAIN,1geadrmttge3nhcjwgazdope.ourdvsss.com
 DOMAIN,1geadrmttge3nhcjwgwzdqqe.ourdvsss.com
 DOMAIN,1gr3uomttgr31hcjo8yzdnco.ourdvsss.com
@@ -62,46 +54,20 @@ DOMAIN,1gr5dgmttgha1hcj3gczdcpo.ourdvsss.com
 DOMAIN,1gr5dgmttgha1hcj3gczdcqy.ourdvsss.com
 DOMAIN,1gr5dgmttgha1hcttgrzdnpo.ourdvsss.com
 DOMAIN,1graukmttga4nhcjtgozdgce.ourdvsss.com
-DOMAIN,218-91-225-1.ksyungslb.com
-DOMAIN,219-155-150-1.ksyungslb.com
-DOMAIN,222-188-6-1.ksyungslb.com
-DOMAIN,36-104-134-1.ksyungslb.com
-DOMAIN,36-25-252-1.ksyungslb.com
 DOMAIN,3ge3drmttga5nhcbqge3ur.ourdvsss.com
 DOMAIN,3geauymtsgrzdnqbofa5do.ourdvsss.com
 DOMAIN,3geauymtsgrzdnqbofa5dy.ourdvsss.com
 DOMAIN,3geauymtsgrzdrcbzfahue.ourdvsss.com
 DOMAIN,3geauymtsgrzdrcbzfahuk.ourdvsss.com
 DOMAIN,4go41hcjtgazdoctqge4o.ourdvsss.com
-DOMAIN,accounts.google.com/gsi/*
-DOMAIN,ads3-normal-hl.zijieapi.com
-DOMAIN,ads3-normal.zijieapi.com
-DOMAIN,ads5-normal-hl.zijieapi.com
-DOMAIN,ads5-normal.zijieapi.com
-DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net
 DOMAIN,api.iplay.163.com
-DOMAIN,aqqmusic.tc.qq.com
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,d1unuk07s6td74.cloudfront.net
 DOMAIN,d348twzf7a8p5.cloudfront.net
 DOMAIN,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
-DOMAIN,dldir1.qq.com
 DOMAIN,doy2mn9upadnk.cloudfront.net
-DOMAIN,iacc.qq.com
-DOMAIN,ins-eeww7kom.ias.tencent-cloud.net
-DOMAIN,ios.video.mpush.qq.com
-DOMAIN,log3-applog-hl.fqnovel.com
-DOMAIN,log3-applog.fqnovel.com
-DOMAIN,log5-applog-hl.fqnovel.com
-DOMAIN,log5-applog.fqnovel.com
 DOMAIN,mam.netease.com
-DOMAIN,moo.qq.com
-DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
-DOMAIN,p3-ad-sign.byteimg.com
-DOMAIN,p6-ad-sign.byteimg.com
-DOMAIN,p9-ad-sign.byteimg.com
-DOMAIN,rdelivery.qq.com
 DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 DOMAIN,roblox-poc.global.ssl.fastly.net
 DOMAIN,robloxcorp.s.llnwi.net
@@ -109,18 +75,6 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
-DOMAIN,rtlog3-applog-hl.fqnovel.com
-DOMAIN,rtlog3-applog.fqnovel.com
-DOMAIN,rtlog5-applog-hl.fqnovel.com
-DOMAIN,rtlog5-applog.fqnovel.com
-DOMAIN,ts.qq.com
-DOMAIN,upos-hz-mirrorakam.akamaized.net
-DOMAIN,v.streaming.qq.com
-DOMAIN,video-public-1258344701.shiply-cdn.qq.com
-DOMAIN,video-search-1258344701.shiply-cdn.qq.com
-DOMAIN,video-vip-1258344701.shiply-cdn.qq.com
-DOMAIN,wetv.qq.com
-DOMAIN,yoo.gtimg.com
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,bilibili
 DOMAIN-KEYWORD,musical.ly
@@ -267,37 +221,7 @@ DOMAIN-SUFFIX,activity05.com
 DOMAIN-SUFFIX,activitybyte.com
 DOMAIN-SUFFIX,ad-diamond.cn
 DOMAIN-SUFFIX,ad-diamond.com
-DOMAIN-SUFFIX,ad.browser.qq.com
-DOMAIN-SUFFIX,ad.cctv.com
-DOMAIN-SUFFIX,ad.qq.com
-DOMAIN-SUFFIX,ad.qun.qq.com
-DOMAIN-SUFFIX,ad.tencentmusic.com
-DOMAIN-SUFFIX,ad.toutiao.com
-DOMAIN-SUFFIX,ad.weixin.qq.com
-DOMAIN-SUFFIX,adbehavior.ximalaya.com
-DOMAIN-SUFFIX,adfilter.imtt.qq.com
-DOMAIN-SUFFIX,adnet.qq.com
-DOMAIN-SUFFIX,adping.qq.com
-DOMAIN-SUFFIX,adpm.app.qq.com
-DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,ads1.lfengmobile.com
-DOMAIN-SUFFIX,adsclick.qq.com
-DOMAIN-SUFFIX,adse.wsa.ximalaya.com
-DOMAIN-SUFFIX,adse.ximalaya.com
-DOMAIN-SUFFIX,adserviceretry.kglink.cn
-DOMAIN-SUFFIX,adserviceretry.kugou.com
-DOMAIN-SUFFIX,adsfile.qq.com
-DOMAIN-SUFFIX,adshmmsg.qq.com
-DOMAIN-SUFFIX,adslvfile.qq.com
-DOMAIN-SUFFIX,adslvseed.qq.com
-DOMAIN-SUFFIX,adsmind.apdcdn.tc.qq.com
-DOMAIN-SUFFIX,adsqqclick.qq.com
-DOMAIN-SUFFIX,adstats.tencentmusic.com
-DOMAIN-SUFFIX,adstestview.qq.com
-DOMAIN-SUFFIX,adsview.qq.com
-DOMAIN-SUFFIX,adsview2.qq.com
-DOMAIN-SUFFIX,adv.app.qq.com
-DOMAIN-SUFFIX,adver.qq.com
 DOMAIN-SUFFIX,afp.pplive.com
 DOMAIN-SUFFIX,aga21.cn
 DOMAIN-SUFFIX,agconnect.link
@@ -329,7 +253,6 @@ DOMAIN-SUFFIX,alloyteam.com
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,androidga.com
 DOMAIN-SUFFIX,androidgo.duapp.com
 DOMAIN-SUFFIX,animetamashi.cn
@@ -339,34 +262,6 @@ DOMAIN-SUFFIX,anitama.net
 DOMAIN-SUFFIX,anquanke.com
 DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,anycross.com
-DOMAIN-SUFFIX,ap-bangkok.myqcloud.com
-DOMAIN-SUFFIX,ap-bangkok.tencentcos.cn
-DOMAIN-SUFFIX,ap-bangkok.tencentcos.com
-DOMAIN-SUFFIX,ap-bangkok.tencentcos.com.cn
-DOMAIN-SUFFIX,ap-hongkong.myqcloud.com
-DOMAIN-SUFFIX,ap-hongkong.tencentcos.cn
-DOMAIN-SUFFIX,ap-hongkong.tencentcos.com
-DOMAIN-SUFFIX,ap-hongkong.tencentcos.com.cn
-DOMAIN-SUFFIX,ap-jakarta.myqcloud.com
-DOMAIN-SUFFIX,ap-jakarta.tencentcos.cn
-DOMAIN-SUFFIX,ap-jakarta.tencentcos.com
-DOMAIN-SUFFIX,ap-jakarta.tencentcos.com.cn
-DOMAIN-SUFFIX,ap-mumbai.myqcloud.com
-DOMAIN-SUFFIX,ap-mumbai.tencentcos.cn
-DOMAIN-SUFFIX,ap-mumbai.tencentcos.com
-DOMAIN-SUFFIX,ap-mumbai.tencentcos.com.cn
-DOMAIN-SUFFIX,ap-seoul.myqcloud.com
-DOMAIN-SUFFIX,ap-seoul.tencentcos.cn
-DOMAIN-SUFFIX,ap-seoul.tencentcos.com
-DOMAIN-SUFFIX,ap-seoul.tencentcos.com.cn
-DOMAIN-SUFFIX,ap-singapore.myqcloud.com
-DOMAIN-SUFFIX,ap-singapore.tencentcos.cn
-DOMAIN-SUFFIX,ap-singapore.tencentcos.com
-DOMAIN-SUFFIX,ap-singapore.tencentcos.com.cn
-DOMAIN-SUFFIX,ap-tokyo.myqcloud.com
-DOMAIN-SUFFIX,ap-tokyo.tencentcos.cn
-DOMAIN-SUFFIX,ap-tokyo.tencentcos.com
-DOMAIN-SUFFIX,ap-tokyo.tencentcos.com.cn
 DOMAIN-SUFFIX,apaas-zone-test.com
 DOMAIN-SUFFIX,apcdns.net
 DOMAIN-SUFFIX,apdcdn.com
@@ -393,7 +288,6 @@ DOMAIN-SUFFIX,b1pnz.cn
 DOMAIN-SUFFIX,b23.tv
 DOMAIN-SUFFIX,b82yxres.cn
 DOMAIN-SUFFIX,b8zey.cn
-DOMAIN-SUFFIX,badjs.weixinbridge.com
 DOMAIN-SUFFIX,baeapps.com
 DOMAIN-SUFFIX,baetyl.tech
 DOMAIN-SUFFIX,baidu-int.com
@@ -450,7 +344,6 @@ DOMAIN-SUFFIX,bdns-restore.net
 DOMAIN-SUFFIX,bdns-test.com
 DOMAIN-SUFFIX,bdns-test.net
 DOMAIN-SUFFIX,bdppe.net
-DOMAIN-SUFFIX,bds.snssdk.com
 DOMAIN-SUFFIX,bdsagslb.com
 DOMAIN-SUFFIX,bdsagslbtest.com
 DOMAIN-SUFFIX,bdtjrcv.com
@@ -460,9 +353,6 @@ DOMAIN-SUFFIX,bdxiguastatic.com
 DOMAIN-SUFFIX,bdxiguavod.com
 DOMAIN-SUFFIX,bdycdn.com
 DOMAIN-SUFFIX,bdzjdsagslb.com
-DOMAIN-SUFFIX,beacon.cdn.qq.com
-DOMAIN-SUFFIX,beacon.qq.com
-DOMAIN-SUFFIX,beaconcdn.qq.com
 DOMAIN-SUFFIX,beike.cn
 DOMAIN-SUFFIX,bescloud.com
 DOMAIN-SUFFIX,besclouds.com
@@ -536,8 +426,6 @@ DOMAIN-SUFFIX,bplslb.com
 DOMAIN-SUFFIX,bpltm.com
 DOMAIN-SUFFIX,brawlstars.cn
 DOMAIN-SUFFIX,brmnq.com
-DOMAIN-SUFFIX,btrace.qq.com
-DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,build9s.io
 DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,butterfly-static.cn
@@ -680,7 +568,6 @@ DOMAIN-SUFFIX,bytexservice.com
 DOMAIN-SUFFIX,c30tu.cn
 DOMAIN-SUFFIX,c4vxy.cn
 DOMAIN-SUFFIX,c8bjj.cn
-DOMAIN-SUFFIX,ca.file.myqcloud.com
 DOMAIN-SUFFIX,cache4ever.com
 DOMAIN-SUFFIX,cache666.com
 DOMAIN-SUFFIX,capcut.cn
@@ -798,10 +685,6 @@ DOMAIN-SUFFIX,content4ads.com
 DOMAIN-SUFFIX,cookicut.com
 DOMAIN-SUFFIX,coolsite.vip
 DOMAIN-SUFFIX,corari.com
-DOMAIN-SUFFIX,cosca.myqcloud.com
-DOMAIN-SUFFIX,cosger.myqcloud.com
-DOMAIN-SUFFIX,coshk.myqcloud.com
-DOMAIN-SUFFIX,cossgp.myqcloud.com
 DOMAIN-SUFFIX,coze-dns-01.com
 DOMAIN-SUFFIX,coze.cn
 DOMAIN-SUFFIX,coze.com
@@ -966,7 +849,6 @@ DOMAIN-SUFFIX,dycloudbk.com
 DOMAIN-SUFFIX,dyhgames.com
 DOMAIN-SUFFIX,dz0p8.cn
 DOMAIN-SUFFIX,dzpw1.cn
-DOMAIN-SUFFIX,e.qq.com
 DOMAIN-SUFFIX,e6dk1.cn
 DOMAIN-SUFFIX,e8h2ty.tdum.alibaba.com
 DOMAIN-SUFFIX,ebjvu.cn
@@ -991,17 +873,8 @@ DOMAIN-SUFFIX,eqb2g.cn
 DOMAIN-SUFFIX,erg3r.com
 DOMAIN-SUFFIX,essurl.com
 DOMAIN-SUFFIX,estrongs.com
-DOMAIN-SUFFIX,eu-frankfurt.myqcloud.com
-DOMAIN-SUFFIX,eu-frankfurt.tencentcos.cn
-DOMAIN-SUFFIX,eu-frankfurt.tencentcos.com
-DOMAIN-SUFFIX,eu-frankfurt.tencentcos.com.cn
-DOMAIN-SUFFIX,eu-moscow.myqcloud.com
-DOMAIN-SUFFIX,eu-moscow.tencentcos.cn
-DOMAIN-SUFFIX,eu-moscow.tencentcos.com
-DOMAIN-SUFFIX,eu-moscow.tencentcos.com.cn
 DOMAIN-SUFFIX,ewindcloud.com.cn
 DOMAIN-SUFFIX,exmailgz.com
-DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,eyoubaidu.com
 DOMAIN-SUFFIX,ez2q5.cn
 DOMAIN-SUFFIX,ez4q2.cn
@@ -1118,9 +991,7 @@ DOMAIN-SUFFIX,gcloudcstestonly.com
 DOMAIN-SUFFIX,gclouddolphin.com
 DOMAIN-SUFFIX,gcloudsdk.com
 DOMAIN-SUFFIX,gcloudsvcs.com
-DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,gdtimg.com
-DOMAIN-SUFFIX,ger.file.myqcloud.com
 DOMAIN-SUFFIX,getfeishu.cn
 DOMAIN-SUFFIX,getfeishu.com
 DOMAIN-SUFFIX,getsays.cn
@@ -1197,14 +1068,11 @@ DOMAIN-SUFFIX,hifuntv.com
 DOMAIN-SUFFIX,hisilicon.com
 DOMAIN-SUFFIX,hisilicon.com.cn
 DOMAIN-SUFFIX,hitv.com
-DOMAIN-SUFFIX,hk.file.myqcloud.com
 DOMAIN-SUFFIX,hkd82.com
 DOMAIN-SUFFIX,hkgcloudcs.com
 DOMAIN-SUFFIX,hongxiu.com
-DOMAIN-SUFFIX,hq-tracking.qq.com
 DOMAIN-SUFFIX,hr-welink.com
 DOMAIN-SUFFIX,hsz71.cn
-DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,huasheng.cn
 DOMAIN-SUFFIX,huawei.com
 DOMAIN-SUFFIX,huawei.com.cn
@@ -1284,8 +1152,6 @@ DOMAIN-SUFFIX,hwtelcloud.com
 DOMAIN-SUFFIX,hwtrip.com
 DOMAIN-SUFFIX,hypercachenet.com
 DOMAIN-SUFFIX,hypercachenode.com
-DOMAIN-SUFFIX,i.qq.com
-DOMAIN-SUFFIX,i.snssdk.com
 DOMAIN-SUFFIX,i360mall.com
 DOMAIN-SUFFIX,iappsafe.cn
 DOMAIN-SUFFIX,iappsafe.com
@@ -1348,8 +1214,6 @@ DOMAIN-SUFFIX,ingags.com
 DOMAIN-SUFFIX,inspirecloud.cn
 DOMAIN-SUFFIX,inspirecloud.com
 DOMAIN-SUFFIX,instreet.com
-DOMAIN-SUFFIX,inte.sogou.com
-DOMAIN-SUFFIX,inte.sogoucdn.com
 DOMAIN-SUFFIX,intltencentcos.com
 DOMAIN-SUFFIX,ioage.com
 DOMAIN-SUFFIX,iot-tencent.com
@@ -1365,7 +1229,6 @@ DOMAIN-SUFFIX,iqiyiedge.com
 DOMAIN-SUFFIX,iqiyiedge.net
 DOMAIN-SUFFIX,iqiyipic.com
 DOMAIN-SUFFIX,isd.com
-DOMAIN-SUFFIX,isdspeed.qq.com
 DOMAIN-SUFFIX,isealsuite.com
 DOMAIN-SUFFIX,ishengdian.cn
 DOMAIN-SUFFIX,ispqcloud.com
@@ -1542,11 +1405,7 @@ DOMAIN-SUFFIX,livesaasvolccdn.com
 DOMAIN-SUFFIX,ljhks.com
 DOMAIN-SUFFIX,ljhks.net
 DOMAIN-SUFFIX,local-ip.online
-DOMAIN-SUFFIX,log.tbs.qq.com
-DOMAIN-SUFFIX,log.zijieapi.com
 DOMAIN-SUFFIX,lrts.me
-DOMAIN-SUFFIX,lu.sogou.com
-DOMAIN-SUFFIX,lu.sogoucdn.com
 DOMAIN-SUFFIX,luckysf.net
 DOMAIN-SUFFIX,ludashi.com
 DOMAIN-SUFFIX,ludosuperstar.cn
@@ -1572,12 +1431,9 @@ DOMAIN-SUFFIX,mcbbs.net
 DOMAIN-SUFFIX,mcdemo.show
 DOMAIN-SUFFIX,mchost.guru
 DOMAIN-SUFFIX,mcprev.cn
-DOMAIN-SUFFIX,mcs.snssdk.com
-DOMAIN-SUFFIX,mdt.qq.com
 DOMAIN-SUFFIX,mediaainet.com
 DOMAIN-SUFFIX,meegobeta.com
 DOMAIN-SUFFIX,metalrevolution.com
-DOMAIN-SUFFIX,mfm.video.qq.com
 DOMAIN-SUFFIX,mgamer.cn
 DOMAIN-SUFFIX,mgtv.com
 DOMAIN-SUFFIX,midasbuy.com
@@ -1595,20 +1451,14 @@ DOMAIN-SUFFIX,mmbizurl.cn
 DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,modernjs.cn
 DOMAIN-SUFFIX,monidata.com
-DOMAIN-SUFFIX,monitor.music.qq.com
-DOMAIN-SUFFIX,monitor.uu.qq.com
-DOMAIN-SUFFIX,mpush.qq.com
 DOMAIN-SUFFIX,mszdld.cn
 DOMAIN-SUFFIX,mszdld.com
 DOMAIN-SUFFIX,mszdld.net
 DOMAIN-SUFFIX,mting.info
-DOMAIN-SUFFIX,mtrace.qq.com
 DOMAIN-SUFFIX,multilingual-volc.com
 DOMAIN-SUFFIX,muscdn.com
 DOMAIN-SUFFIX,music.126.net
 DOMAIN-SUFFIX,music.163.com
-DOMAIN-SUFFIX,music.qq.com
-DOMAIN-SUFFIX,music.tc.qq.com
 DOMAIN-SUFFIX,music.xiaomi.com
 DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,muyewx.com
@@ -1628,18 +1478,6 @@ DOMAIN-SUFFIX,myhwclouds.net
 DOMAIN-SUFFIX,myimis.com
 DOMAIN-SUFFIX,myparallelstory.com
 DOMAIN-SUFFIX,myqcloud.com
-DOMAIN-SUFFIX,na-ashburn.myqcloud.com
-DOMAIN-SUFFIX,na-ashburn.tencentcos.cn
-DOMAIN-SUFFIX,na-ashburn.tencentcos.com
-DOMAIN-SUFFIX,na-ashburn.tencentcos.com.cn
-DOMAIN-SUFFIX,na-siliconvalley.myqcloud.com
-DOMAIN-SUFFIX,na-siliconvalley.tencentcos.cn
-DOMAIN-SUFFIX,na-siliconvalley.tencentcos.com
-DOMAIN-SUFFIX,na-siliconvalley.tencentcos.com.cn
-DOMAIN-SUFFIX,na-toronto.myqcloud.com
-DOMAIN-SUFFIX,na-toronto.tencentcos.cn
-DOMAIN-SUFFIX,na-toronto.tencentcos.com
-DOMAIN-SUFFIX,na-toronto.tencentcos.com.cn
 DOMAIN-SUFFIX,nagcloudcs.com
 DOMAIN-SUFFIX,ncfimg.com
 DOMAIN-SUFFIX,ndcpp.com
@@ -1708,33 +1546,25 @@ DOMAIN-SUFFIX,paddlepaddle.org.cn
 DOMAIN-SUFFIX,pangle.cn
 DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
-DOMAIN-SUFFIX,pangolin-hl.snssdk.com
-DOMAIN-SUFFIX,pangolin-lf.snssdk.com
-DOMAIN-SUFFIX,pangolin-lq.snssdk.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
-DOMAIN-SUFFIX,pangolin.snssdk.com
 DOMAIN-SUFFIX,panplayable-toutiao-b.com
 DOMAIN-SUFFIX,panplayable-toutiao.com
 DOMAIN-SUFFIX,papocket.com
 DOMAIN-SUFFIX,passivedns.cn
-DOMAIN-SUFFIX,pb.i.sogou.com
 DOMAIN-SUFFIX,pc120.com
-DOMAIN-SUFFIX,pgdt.gtimg.cn
 DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
 DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
 DOMAIN-SUFFIX,pglstatp-toutiao-b.com
 DOMAIN-SUFFIX,pglstatp-toutiao.com
 DOMAIN-SUFFIX,picpic-ai.cn
-DOMAIN-SUFFIX,pingjs.qq.com
 DOMAIN-SUFFIX,pinyin.cn
 DOMAIN-SUFFIX,pipix.com
 DOMAIN-SUFFIX,pipixiaha.com
 DOMAIN-SUFFIX,pixeldance.com
 DOMAIN-SUFFIX,piyipiba.com
 DOMAIN-SUFFIX,pmallstore.com
-DOMAIN-SUFFIX,pmir.3g.qq.com
 DOMAIN-SUFFIX,pn1waq.com
 DOMAIN-SUFFIX,popincdn.com
 DOMAIN-SUFFIX,powerapp.cn
@@ -1762,7 +1592,6 @@ DOMAIN-SUFFIX,pubbcsapp.com
 DOMAIN-SUFFIX,pubghelper.com
 DOMAIN-SUFFIX,pubgno1.cn
 DOMAIN-SUFFIX,pubgtool.com
-DOMAIN-SUFFIX,push.qq.com
 DOMAIN-SUFFIX,q-supreme.cn
 DOMAIN-SUFFIX,q-supreme.com
 DOMAIN-SUFFIX,q78s5.com
@@ -1861,15 +1690,12 @@ DOMAIN-SUFFIX,qq.com.cn
 DOMAIN-SUFFIX,qq.design
 DOMAIN-SUFFIX,qq.wang
 DOMAIN-SUFFIX,qq.xn--fiqs8s
-DOMAIN-SUFFIX,qqdata.ab.qq.com
 DOMAIN-SUFFIX,qqgameapp.com
 DOMAIN-SUFFIX,qqgamedesign.com
 DOMAIN-SUFFIX,qqmail.com
 DOMAIN-SUFFIX,qqmra.cn
 DOMAIN-SUFFIX,qqmra.com
 DOMAIN-SUFFIX,qqmusic.com
-DOMAIN-SUFFIX,qqmusic.qq.com
-DOMAIN-SUFFIX,qqvideo.gtimg.com
 DOMAIN-SUFFIX,qss-lb.com
 DOMAIN-SUFFIX,qualitycloud.top
 DOMAIN-SUFFIX,qwe1e.com
@@ -1903,9 +1729,6 @@ DOMAIN-SUFFIX,redelight.cn
 DOMAIN-SUFFIX,rednote.com
 DOMAIN-SUFFIX,rednote.com.my
 DOMAIN-SUFFIX,rednotecdn.com
-DOMAIN-SUFFIX,report.qqweb.qq.com
-DOMAIN-SUFFIX,report.tencentmusic.com
-DOMAIN-SUFFIX,rmonitor.qq.com
 DOMAIN-SUFFIX,rmwxgame.com
 DOMAIN-SUFFIX,rnote.com
 DOMAIN-SUFFIX,ro-blox.com
@@ -1953,10 +1776,6 @@ DOMAIN-SUFFIX,rumt-zh.com
 DOMAIN-SUFFIX,s-zone.com
 DOMAIN-SUFFIX,s.zampdsp.com
 DOMAIN-SUFFIX,s7y3.com
-DOMAIN-SUFFIX,sa-saopaulo.myqcloud.com
-DOMAIN-SUFFIX,sa-saopaulo.tencentcos.cn
-DOMAIN-SUFFIX,sa-saopaulo.tencentcos.com
-DOMAIN-SUFFIX,sa-saopaulo.tencentcos.com.cn
 DOMAIN-SUFFIX,saasops.tech
 DOMAIN-SUFFIX,safe-lb.com
 DOMAIN-SUFFIX,safeapk.cn
@@ -1985,10 +1804,8 @@ DOMAIN-SUFFIX,securityinsight.com
 DOMAIN-SUFFIX,securityinsight.com.cn
 DOMAIN-SUFFIX,serverlesscloud.cn
 DOMAIN-SUFFIX,servicewechat.com
-DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
 DOMAIN-SUFFIX,sg.cn
 DOMAIN-SUFFIX,sg.work
-DOMAIN-SUFFIX,sgp.file.myqcloud.com
 DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,sgtmos.com
 DOMAIN-SUFFIX,sgyeyou.com
@@ -2019,7 +1836,6 @@ DOMAIN-SUFFIX,sms18.com
 DOMAIN-SUFFIX,smtcdns.com
 DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,snap-buy.com
-DOMAIN-SUFFIX,sngmta.qq.com
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,so.com
 DOMAIN-SUFFIX,sogo.com
@@ -2051,7 +1867,6 @@ DOMAIN-SUFFIX,speedvr.cn
 DOMAIN-SUFFIX,springen.cn
 DOMAIN-SUFFIX,srmkp.cn
 DOMAIN-SUFFIX,starlakelab.com
-DOMAIN-SUFFIX,stat.y.qq.com
 DOMAIN-SUFFIX,statusfeishu.cn
 DOMAIN-SUFFIX,statuslarkoffice.com
 DOMAIN-SUFFIX,suike.cn
@@ -2069,7 +1884,6 @@ DOMAIN-SUFFIX,t4x3.com
 DOMAIN-SUFFIX,t79d6.com
 DOMAIN-SUFFIX,t7rt5.com
 DOMAIN-SUFFIX,taihe.com
-DOMAIN-SUFFIX,tajs.qq.com
 DOMAIN-SUFFIX,tamaegis.com
 DOMAIN-SUFFIX,tapd.cn
 DOMAIN-SUFFIX,tazai.com
@@ -2095,7 +1909,6 @@ DOMAIN-SUFFIX,tcloudhw.com
 DOMAIN-SUFFIX,tcloudhw.net
 DOMAIN-SUFFIX,tcloudscdn.com
 DOMAIN-SUFFIX,tcloudscdn.net
-DOMAIN-SUFFIX,tcss.qq.com
 DOMAIN-SUFFIX,tcwqqdy.guru
 DOMAIN-SUFFIX,tdnsdl1.cn
 DOMAIN-SUFFIX,tdnsdl1.com.cn
@@ -2219,7 +2032,6 @@ DOMAIN-SUFFIX,tfogc.com
 DOMAIN-SUFFIX,tgovcloud.com
 DOMAIN-SUFFIX,thelarkcloud.com
 DOMAIN-SUFFIX,thenewslens.com
-DOMAIN-SUFFIX,theta.sogoucdn.com
 DOMAIN-SUFFIX,theworld.cn
 DOMAIN-SUFFIX,tiapi.cn
 DOMAIN-SUFFIX,tiapi.net
@@ -2261,8 +2073,6 @@ DOMAIN-SUFFIX,tlivecdn.com
 DOMAIN-SUFFIX,tlivemcdn.com
 DOMAIN-SUFFIX,tlivepush.com
 DOMAIN-SUFFIX,tlivesource.com
-DOMAIN-SUFFIX,tmead.y.qq.com
-DOMAIN-SUFFIX,tmeadcomm.y.qq.com
 DOMAIN-SUFFIX,toscdn.com
 DOMAIN-SUFFIX,tourismshow.cn
 DOMAIN-SUFFIX,tourismuser.cn
@@ -2298,11 +2108,9 @@ DOMAIN-SUFFIX,toutiaovod.com
 DOMAIN-SUFFIX,toutiaowap.cn
 DOMAIN-SUFFIX,toutiaowap.com
 DOMAIN-SUFFIX,toutiaowap.net
-DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,tr-test-ali.net
 DOMAIN-SUFFIX,tr-test.net
 DOMAIN-SUFFIX,tr-testboe.net
-DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,trae.com.cn
@@ -2349,13 +2157,10 @@ DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,uposdash-302-bilivideo.yfcdn.net
-DOMAIN-SUFFIX,uranus.sogou.com
 DOMAIN-SUFFIX,url.cn
 DOMAIN-SUFFIX,urlqh.cn
 DOMAIN-SUFFIX,useso.com
 DOMAIN-SUFFIX,v-56.com
-DOMAIN-SUFFIX,v.qq.com
-DOMAIN-SUFFIX,v.smtcdns.com
 DOMAIN-SUFFIX,v1d.szbdyd.com
 DOMAIN-SUFFIX,v2ig.cn
 DOMAIN-SUFFIX,v2mg.cn
@@ -2397,7 +2202,6 @@ DOMAIN-SUFFIX,vestack-preview.com
 DOMAIN-SUFFIX,vestack-sandbox.com
 DOMAIN-SUFFIX,vestack.cloud
 DOMAIN-SUFFIX,vfcdnrd.com
-DOMAIN-SUFFIX,video.qq.com
 DOMAIN-SUFFIX,videojj.com
 DOMAIN-SUFFIX,videoxiaoyouxi.com
 DOMAIN-SUFFIX,vlabimg.com
@@ -2553,7 +2357,6 @@ DOMAIN-SUFFIX,volx.cn
 DOMAIN-SUFFIX,vplay8.com
 DOMAIN-SUFFIX,vrbt.mobi
 DOMAIN-SUFFIX,vscenevideo.com
-DOMAIN-SUFFIX,vv.video.qq.com
 DOMAIN-SUFFIX,vxo7tu.com
 DOMAIN-SUFFIX,wakaligong.com
 DOMAIN-SUFFIX,wannianqingjianzhan.com
@@ -2583,7 +2386,6 @@ DOMAIN-SUFFIX,wework-studio.com
 DOMAIN-SUFFIX,wggames.cn
 DOMAIN-SUFFIX,whwps.cn
 DOMAIN-SUFFIX,wingsmobiletek.cn
-DOMAIN-SUFFIX,wit.qq.com
 DOMAIN-SUFFIX,woaihuoshan.com
 DOMAIN-SUFFIX,wohst8.com
 DOMAIN-SUFFIX,worldofship.cn
@@ -2615,7 +2417,6 @@ DOMAIN-SUFFIX,wtturl.cn
 DOMAIN-SUFFIX,wukong.com
 DOMAIN-SUFFIX,wukongwenda.cn
 DOMAIN-SUFFIX,wukongwenda.com
-DOMAIN-SUFFIX,wuliao.epro.sogou.com
 DOMAIN-SUFFIX,wwc.alicdn.com
 DOMAIN-SUFFIX,wxaurl.cn
 DOMAIN-SUFFIX,wxcloudrun.com
@@ -2701,7 +2502,6 @@ DOMAIN-SUFFIX,xsjom.com
 DOMAIN-SUFFIX,xxsy.net
 DOMAIN-SUFFIX,xxsypro.com
 DOMAIN-SUFFIX,xyf61.cn
-DOMAIN-SUFFIX,y.qq.com
 DOMAIN-SUFFIX,y78r.com
 DOMAIN-SUFFIX,yangshipin.cn
 DOMAIN-SUFFIX,yeyingkf.com
@@ -2934,7 +2734,6 @@ USER-AGENT,walkman*
 USER-AGENT,xiami*
 USER-AGENT,youku*
 
-# ====== 統計信息 ======
-# 最終規則數: 2911 條
-# 重複已去除: 327 條
-# 下載成功率: 15/15
+# ====== 統計資訊 ======
+# 最終規則數: 2714 條
+# 重複、寫錯或已涵蓋而移除: 519 條
